@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hey Handsome…!!! open this 💌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="screen" id="screen1">
+    <img src="images/heart.png" class="mainheart">
+    <h2>You have a message from your LOVE!!!</h2>
+    <button onclick="nextScreen(2)">Click here to read</button>
+</div>
+
+<div class="screen hidden" id="screen2">
+    <h2>Hi Handsome!!! 😍</h2>
+    <p>I want to tell you something!!!</p>
+    <button onclick="nextScreen(3)">Press here</button>
+</div>
+
+<div class="screen hidden" id="screen3">
+    <h2>I LOVE YOU!!! 🫣</h2>
+    <h3>Will you be my VALENTINE? 🫴💍</h3>
+
+    <button onclick="nextScreen(4)">Accept Proposal 💖</button>
+    <button onclick="nextScreen(7)">Reject 😏</button>
+</div>
+
+<div class="screen hidden" id="screen4">
+    <h2>🎁 Tap the Gift Box 🎁</h2>
+    <img src="images/gift.png" class="gift" onclick="openGift()">
+</div>
+
+<div class="screen hidden" id="screen5">
+    <h2>Take your ring 💍🥳</h2>
+    <img src="images/ring.png" class="ring" onclick="showHands()">
+</div>
+
+<div class="screen hidden" id="screen6">
+    <h2>Forever Yours lovely girl 🥰</h2>
+    <video class="lovevideo" id="lovevideo">
+    <source src="images/love.mp4" type="video/mp4">
+</video>
+    <br><br>
+</div>
+
+
+<script src="script.js"></script>
+<!-- Rejection Screen -->
+<div class="screen hidden" id="screen7">
+    <h2>Ohhh 😢 you rejected me...</h2>
+
+    <p>
+        But I won’t give up so easily 💔<br>
+        I like you so much 🥺<br>
+        You are very special to me 💖<br>
+        Please think again...
+    </p>
+
+    <h3>You don't have another choice 😌❤️</h3>
+
+    <button onclick="nextScreen(4)">Okay fine... I accept 💘</button>
+</div>
+<audio id="sadSong">
+    <source src="sad.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
